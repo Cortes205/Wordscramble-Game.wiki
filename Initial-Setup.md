@@ -34,6 +34,7 @@
 - On the left sidebar, you will need to create a new database (with the default configurations) named db_words
 - After, in the docker terminal, in the Wordscramble-Game directory, run the following commands:
     - `npm install`
+    - `npm run build`
     - `composer install`
     - `php artisan optimize`
     - `php artisan migrate`
