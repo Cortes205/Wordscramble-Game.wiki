@@ -43,3 +43,4 @@
 ## Customization
 
 - [Laravel Docs](https://laravel.com/docs/12.x)
+- [Vue Docs](https://vuejs.org/guide/introduction)
