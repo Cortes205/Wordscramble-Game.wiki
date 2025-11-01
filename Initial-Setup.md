@@ -38,7 +38,7 @@
     - `php artisan optimize`
     - `php artisan migrate`
 - Afterwards, in [phpMyAdmin](http://phpmyadmin.localhost:8080), you should see that `db_words` has some tables!
-- Success!! The app is configured and ready to use!
+- Success!! The app is configured and ready to use! [Wordscramble Game](http://wordscramble.com.localhost:8080)
 
 ## Customization
 
